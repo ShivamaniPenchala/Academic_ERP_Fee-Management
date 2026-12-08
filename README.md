@@ -159,6 +159,7 @@ Academic-ERP/
 │   ├── Database_Design.pdf          # UML class diagram, OR mapping, SQL scripts
 │   ├── SETUP_GUIDE.md               # detailed beginner guide + demo scenarios
 │   └── VIVA_GUIDE.md                # how everything works, explained simply
+├── PROJECT_WORKFLOW_GUIDE.md        # architecture & workflow guide
 └── README.md
 ```
 
@@ -248,6 +249,7 @@ Example: `MT2025001`. Roll numbers are unique in the database.
 
 ## 📚 Documentation
 
+- [Project Workflow & Architecture Guide](PROJECT_WORKFLOW_GUIDE.md): architecture, login flow, bill and payment workflow, data flows and key components
 - [Detailed Setup & Demo Guide](documentation/SETUP_GUIDE.md): step-by-step beginner setup, sample data, every test scenario and troubleshooting
 - [Viva Guide](documentation/VIVA_GUIDE.md): how React, Axios, REST, JPA, OAuth, RBAC, payments and exceptions work
 - [Database Design (PDF)](documentation/Database_Design.pdf): UML class diagram, OR mapping and SQL scripts
